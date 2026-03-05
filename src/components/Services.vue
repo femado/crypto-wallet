@@ -137,12 +137,7 @@ export default {}
 
 
 @media screen and (min-width: 300px) and (max-width: 768px) {
-    .parent{
-        /* flex-direction: column; */
-        /* width: 90% !important; */
-      
-       
-    }
+    
 
     .parent-one{
       flex-direction: column;
